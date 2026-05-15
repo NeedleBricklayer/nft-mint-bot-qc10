@@ -1,4 +1,4 @@
-# 
+# custom NFT Trading Bot for nft mint bot | price-impact-analysis & bundle-transactions offers the most advanced nft mint bot, with price-impact-analysis and bundle-transactions.
 
 
 
